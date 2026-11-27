@@ -4,6 +4,10 @@
     {
       "lang": "de",
       "value": "Testprofil - Item"
+    },
+    {
+      "lang": "en",
+      "value": "Test Profile - Item"
     }
   ],
   "target": [
@@ -15,6 +19,10 @@
         {
           "lang": "de",
           "value": "Item"
+        },
+        {
+          "lang": "en",
+          "value": "Item"
         }
       ],
       "entries": [
@@ -24,6 +32,10 @@
             {
               "lang": "de",
               "value": "Freitext Item A"
+            },
+            {
+              "lang": "en",
+              "value": "Free text item A"
             }
           ],
           "type": "TEXT",
@@ -37,6 +49,10 @@
             {
               "lang": "de",
               "value": "Boolean Item"
+            },
+            {
+              "lang": "en",
+              "value": "Boolean item"
             }
           ],
           "type": "BOOLEAN",
@@ -45,12 +61,20 @@
               {
                 "lang": "de",
                 "value": "störend"
+              },
+              {
+                "lang": "en",
+                "value": "disruptive"
               }
             ],
             "falseLabel": [
               {
                 "lang": "de",
                 "value": "nicht relevant"
+              },
+              {
+                "lang": "en",
+                "value": "not relevant"
               }
             ]
           }
@@ -61,6 +85,10 @@
             {
               "lang": "de",
               "value": "Number Item"
+            },
+            {
+              "lang": "en",
+              "value": "Number item"
             }
           ],
           "type": "NUMBER",
@@ -76,6 +104,10 @@
             {
               "lang": "de",
               "value": "Test Vokabular In-Form Aufgabenbereiche"
+            },
+            {
+              "lang": "en",
+              "value": "Test Vocabulary In-Form Task Areas"
             }
           ],
           "type": "VOCABULARY",
@@ -93,6 +125,10 @@
             {
               "lang": "de",
               "value": "Test Vokabular Dialog  Art der Quelle"
+            },
+            {
+              "lang": "en",
+              "value": "Test Vocabulary Dialog Source Type"
             }
           ],
           "type": "VOCABULARY",
@@ -101,6 +137,24 @@
             "allowMultipleValues": true,
             "maxLevel": 1,
             "selectionMode": "IN_FORM"
+          }
+        },
+        {
+          "id": "w7",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Prozessdaten"
+            },
+            {
+              "lang": "en",
+              "value": "Process data"
+            }
+          ],
+          "type": "VOCABULARY",
+          "parameters": {
+            "url": "https://w3id.org/iqb/v87/cp/",
+            "allowMultipleValues": true
           }
         }
       ]

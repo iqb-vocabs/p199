@@ -1,3 +1,7 @@
+### Änderung von Version 0.7.0 auf Version 0.8.0
+
+Die Metadatenprofile sind jetzt zweisprachig (Deutsch und Englisch): Alle Bezeichnungen von Profilen, Gruppen, Einträgen und Ja/Nein-Texten haben zusätzlich eine englische Übersetzung (`en`).
+
 ### Änderung von Version 0.6.0 auf Version 0.7.0
 
 Aktualisierung der Abhängigkeit auf @iqb/validate-md-profile@^0.10.8.

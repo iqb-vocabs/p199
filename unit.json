@@ -1,15 +1,27 @@
 {
   "id": "https://w3id.org/iqb/p199/unit/",
-  "label": [{
-    "lang": "de",
-    "value": "Testprofil - Aufgabe"
-  }],
-  "target": ["UNIT"],
+  "label": [
+    {
+      "lang": "de",
+      "value": "Testprofil - Aufgabe"
+    },
+    {
+      "lang": "en",
+      "value": "Test Profile - Unit"
+    }
+  ],
+  "target": [
+    "UNIT"
+  ],
   "groups": [
     {
       "label": [
         {
           "lang": "de",
+          "value": "Stimulus"
+        },
+        {
+          "lang": "en",
           "value": "Stimulus"
         }
       ],
@@ -20,6 +32,10 @@
             {
               "lang": "de",
               "value": "Entwickler:in"
+            },
+            {
+              "lang": "en",
+              "value": "Developer"
             }
           ],
           "type": "TEXT",
@@ -33,6 +49,10 @@
             {
               "lang": "de",
               "value": "Klassenstufe"
+            },
+            {
+              "lang": "en",
+              "value": "Grade level"
             }
           ],
           "type": "VOCABULARY",
@@ -48,6 +68,10 @@
             {
               "lang": "de",
               "value": "Test Vokabular In-Form One Aufgabenbereiche"
+            },
+            {
+              "lang": "en",
+              "value": "Test Vocabulary In-Form One Task Areas"
             }
           ],
           "type": "VOCABULARY",
@@ -65,6 +89,10 @@
             {
               "lang": "de",
               "value": "Test Vokabular In_form Multiple Art der Quelle"
+            },
+            {
+              "lang": "en",
+              "value": "Test Vocabulary In_form Multiple Source Type"
             }
           ],
           "type": "VOCABULARY",
@@ -81,6 +109,10 @@
             {
               "lang": "de",
               "value": "Schulform"
+            },
+            {
+              "lang": "en",
+              "value": "School type"
             }
           ],
           "type": "VOCABULARY",
@@ -91,11 +123,33 @@
           }
         },
         {
+          "id": "k0",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Prozessdaten"
+            },
+            {
+              "lang": "en",
+              "value": "Process data"
+            }
+          ],
+          "type": "VOCABULARY",
+          "parameters": {
+            "url": "https://w3id.org/iqb/v87/ca/",
+            "allowMultipleValues": true
+          }
+        },
+        {
           "id": "iqb_spf",
           "label": [
             {
               "lang": "de",
               "value": "Für SPF geeignet"
+            },
+            {
+              "lang": "en",
+              "value": "Suitable for SEN"
             }
           ],
           "type": "BOOLEAN",
@@ -104,12 +158,20 @@
               {
                 "lang": "de",
                 "value": "ja"
+              },
+              {
+                "lang": "en",
+                "value": "yes"
               }
             ],
             "falseLabel": [
               {
                 "lang": "de",
                 "value": "nein"
+              },
+              {
+                "lang": "en",
+                "value": "no"
               }
             ]
           }
@@ -120,6 +182,10 @@
             {
               "lang": "de",
               "value": "hilfsmittelfrei"
+            },
+            {
+              "lang": "en",
+              "value": "without aids"
             }
           ],
           "type": "BOOLEAN",
@@ -128,12 +194,20 @@
               {
                 "lang": "de",
                 "value": "ja"
+              },
+              {
+                "lang": "en",
+                "value": "yes"
               }
             ],
             "falseLabel": [
               {
                 "lang": "de",
                 "value": "nein"
+              },
+              {
+                "lang": "en",
+                "value": "no"
               }
             ]
           }
@@ -144,6 +218,10 @@
             {
               "lang": "de",
               "value": "Kopfhörereinsatz"
+            },
+            {
+              "lang": "en",
+              "value": "Use of headphones"
             }
           ],
           "type": "VOCABULARY",
@@ -160,6 +238,10 @@
             {
               "lang": "de",
               "value": "Leitidee"
+            },
+            {
+              "lang": "en",
+              "value": "Key idea"
             }
           ],
           "type": "VOCABULARY",
@@ -176,6 +258,10 @@
             {
               "lang": "de",
               "value": "Stimuluszeit"
+            },
+            {
+              "lang": "en",
+              "value": "Stimulus time"
             }
           ],
           "type": "NUMBER",
@@ -191,6 +277,10 @@
             {
               "lang": "de",
               "value": "Aufgabenzeit"
+            },
+            {
+              "lang": "en",
+              "value": "Unit time"
             }
           ],
           "type": "NUMBER",
@@ -206,6 +296,10 @@
             {
               "lang": "de",
               "value": "Quellenangaben"
+            },
+            {
+              "lang": "en",
+              "value": "Source references"
             }
           ],
           "type": "TEXT",
@@ -219,6 +313,10 @@
             {
               "lang": "de",
               "value": "Notizfeld"
+            },
+            {
+              "lang": "en",
+              "value": "Notes"
             }
           ],
           "type": "TEXT",
@@ -232,6 +330,10 @@
             {
               "lang": "de",
               "value": "Unverträgliche Aufgaben"
+            },
+            {
+              "lang": "en",
+              "value": "Incompatible units"
             }
           ],
           "type": "TEXT",
@@ -246,6 +348,10 @@
         {
           "lang": "de",
           "value": "Hörsequenz/Video"
+        },
+        {
+          "lang": "en",
+          "value": "Audio sequence/Video"
         }
       ],
       "entries": [
@@ -255,6 +361,10 @@
             {
               "lang": "de",
               "value": "Anzahl Vorspielen"
+            },
+            {
+              "lang": "en",
+              "value": "Number of playbacks"
             }
           ],
           "type": "NUMBER",
@@ -269,6 +379,10 @@
             {
               "lang": "de",
               "value": "Transkript"
+            },
+            {
+              "lang": "en",
+              "value": "Transcript"
             }
           ],
           "type": "TEXT",

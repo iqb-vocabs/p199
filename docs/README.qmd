@@ -22,6 +22,7 @@ ID of profile: [https://w3id.org/iqb/p199/unit/](https://w3id.org/iqb/p199/unit/
 | Test Vokabular In-Form One Aufgabenbereiche | [Vokabular](https://w3id.org/iqb/v53/n1/) | url: '[https://w3id.org/iqb/v53/n1/](https://w3id.org/iqb/v53/n1/)', Einmalauswahl, Zeige nur erste Ebene, integrierte Darstellung, Nummerierung unterdrückt | q5 |
 | Test Vokabular In_form Multiple Art der Quelle | [Vokabular](https://w3id.org/iqb/v28/aq/) | url: '[https://w3id.org/iqb/v28/aq/](https://w3id.org/iqb/v28/aq/)', Mehrfachauswahl, Zeige nur erste Ebene, integrierte Darstellung | q6 |
 | Schulform | [Vokabular](https://w3id.org/kim/schularten/) | url: '[https://w3id.org/kim/schularten/](https://w3id.org/kim/schularten/)', Mehrfachauswahl, Dialogbox, Nummerierung unterdrückt | iqb_school_type |
+| Prozessdaten | [Vokabular](https://w3id.org/iqb/v87/ca/) | url: '[https://w3id.org/iqb/v87/ca/](https://w3id.org/iqb/v87/ca/)', Mehrfachauswahl, Dialogbox | k0 |
 | Für SPF geeignet | Ja/Nein | Text für WAHR: ja, Text für FALSCH: nein | iqb_spf |
 | hilfsmittelfrei | Ja/Nein | Text für WAHR: ja, Text für FALSCH: nein | iqb_unassisted |
 | Kopfhörereinsatz | [Vokabular](https://w3id.org/iqb/v24/kh/) | url: '[https://w3id.org/iqb/v24/kh/](https://w3id.org/iqb/v24/kh/)', Mehrfachauswahl, integrierte Darstellung, Nummerierung unterdrückt | iqb_phones |
@@ -54,6 +55,7 @@ ID of profile: [https://w3id.org/iqb/p199/item/](https://w3id.org/iqb/p199/item/
 | Number Item | Zahl | Kommastellen: 0, Mindestwert: 0, Maximalwert: kein, als Sekunden | w4 |
 | Test Vokabular In-Form Aufgabenbereiche | [Vokabular](https://w3id.org/iqb/v53/n1/) | url: '[https://w3id.org/iqb/v53/n1/](https://w3id.org/iqb/v53/n1/)', Einmalauswahl, Zeige nur erste Ebene, integrierte Darstellung, Nummerierung unterdrückt | w5 |
 | Test Vokabular Dialog  Art der Quelle | [Vokabular](https://w3id.org/iqb/v28/aq/) | url: '[https://w3id.org/iqb/v28/aq/](https://w3id.org/iqb/v28/aq/)', Mehrfachauswahl, Zeige nur erste Ebene, integrierte Darstellung | w6 |
+| Prozessdaten | [Vokabular](https://w3id.org/iqb/v87/cp/) | url: '[https://w3id.org/iqb/v87/cp/](https://w3id.org/iqb/v87/cp/)', Mehrfachauswahl, Dialogbox | w7 |
 
 : {tbl-colwidths="[15,15,55,15]"}
 
